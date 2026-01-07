@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 32" fill="none">
+  <rect width="48" height="32" rx="4" fill="#FDDA24"/>
+  <rect x="4" y="12" width="10" height="8" rx="1" fill="#0033A0"/>
+  <text x="30" y="18" text-anchor="middle" fill="#0033A0" font-family="Arial, sans-serif" font-weight="bold" font-size="6">BANCOLOMBIA</text>
+</svg>

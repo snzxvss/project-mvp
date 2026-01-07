@@ -1,0 +1,9 @@
+export { LoginPage } from './LoginPage';
+export { DashboardPage } from './DashboardPage';
+export { TenantsPage } from './TenantsPage';
+export { TenantDetailPage } from './TenantDetailPage';
+export { PlanesPage } from './PlanesPage';
+export { PagosPage } from './PagosPage';
+export { BrightDataPage } from './BrightDataPage';
+export { WhatsAppPage } from './WhatsAppPage';
+export { AuditPage } from './AuditPage';

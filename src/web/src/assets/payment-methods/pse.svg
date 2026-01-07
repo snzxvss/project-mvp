@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 32" fill="none">
+  <rect width="48" height="32" rx="4" fill="#0033A0"/>
+  <text x="24" y="18" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-weight="bold" font-size="10">PSE</text>
+  <path d="M15 22H33" stroke="#F7D100" stroke-width="2"/>
+</svg>
